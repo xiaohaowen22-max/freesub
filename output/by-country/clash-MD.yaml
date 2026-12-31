@@ -42,7 +42,7 @@ proxies:
   servername: ''
 - name: 🇲🇩 MD 05 - xiaohe
   type: vmess
-  server: 158.173.196.72
+  server: 158.173.196.81
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
